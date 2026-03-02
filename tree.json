@@ -1,0 +1,35 @@
+{
+  "id": "polski-romantyzm-poglebiony",
+  "baseId": "polski-matura-2026",
+  "title": "Romantyzm pogłębiony",
+  "nodes": [
+    { "id": "sonety-krymskie", "title": "Sonety krymskie — Mickiewicz", "branch": "lektury", "tier": 4, "description": "Cykl 18 sonetów: Orient, natura, tęsknota. Stepy akermańskie, Burza, Bakczysaraj.", "terms": ["sonet", "orientalizm", "pielgrzym", "oksymoron"] },
+    { "id": "konrad-wallenrod", "title": "Konrad Wallenrod — Mickiewicz", "branch": "lektury", "tier": 4, "description": "Powieść poetycka. Podstęp jako broń słabszego. Wallenrodyzm.", "terms": ["wallenrodyzm", "powieść poetycka", "podstęp", "Machiavelli"] },
+    { "id": "pan-tadeusz", "title": "Pan Tadeusz — Mickiewicz (fr.)", "branch": "lektury", "tier": 4, "description": "Epopeja narodowa. Szlachta, zajazd, polowanie. Inwokacja.", "terms": ["epopeja", "inwokacja", "szlachta", "zajazd", "koncert Jankiela"] },
+    { "id": "kordian", "title": "Kordian — Słowacki", "branch": "lektury", "tier": 4, "description": "Dramat romantyczny. Samotny buntownik kontra spisek koronacyjny.", "terms": ["winkelriedyzm", "dramat romantyczny", "monolog na Mont Blanc", "Przygotowanie"] },
+    { "id": "m-mesjanizm", "title": "Mesjanizm", "branch": "motywy", "tier": 4, "description": "Polska jako Chrystus narodów — cierpienie odkupicielskie.", "terms": ["mesjanizm", "Chrystus narodów", "Widzenie ks. Piotra"] },
+    { "id": "m-natura", "title": "Natura / Orientalizm", "branch": "motywy", "tier": 4, "description": "Przyroda jako lustro duszy, egzotyczny pejzaż Krymu.", "terms": ["orientalizm", "pejzaż duszy", "synestezja"] },
+    { "id": "m-ludowosc", "title": "Ludowość", "branch": "motywy", "tier": 4, "description": "Lud jako depozytariusz prawdy, ballady i podania.", "terms": ["ludowość", "folklor", "gusła", "pieśń gminna"] },
+    { "id": "w-improwizacja", "title": "Improwizacja", "branch": "warsztat", "tier": 4, "description": "Wielka Improwizacja — poeta kontra Bóg, ekspresja romantyczna.", "terms": ["Wielka Improwizacja", "monolog dramatyczny", "tyrtejski"] },
+    { "id": "g-poemat", "title": "Poemat / Powieść poetycka", "branch": "gatunki", "tier": 4, "description": "Gatunki synkretyczne romantyzmu — narracja + liryzm + dramat.", "terms": ["synkretyzm", "powieść poetycka", "poemat dygresyjny"] }
+  ],
+  "edges": [
+    { "from": "romantyzm", "to": "sonety-krymskie", "type": "branch" },
+    { "from": "romantyzm", "to": "konrad-wallenrod", "type": "branch" },
+    { "from": "romantyzm", "to": "pan-tadeusz", "type": "branch" },
+    { "from": "romantyzm", "to": "kordian", "type": "branch" },
+    { "from": "dziady-iii", "to": "m-mesjanizm", "type": "branch" },
+    { "from": "pan-tadeusz", "to": "m-mesjanizm", "type": "branch" },
+    { "from": "sonety-krymskie", "to": "m-natura", "type": "branch" },
+    { "from": "ballady", "to": "m-ludowosc", "type": "branch" },
+    { "from": "chlopi", "to": "m-ludowosc", "type": "branch" },
+    { "from": "dziady-iii", "to": "w-improwizacja", "type": "branch" },
+    { "from": "konrad-wallenrod", "to": "g-poemat", "type": "branch" },
+    { "from": "pan-tadeusz", "to": "g-epos", "type": "branch" },
+    { "from": "kordian", "to": "m-prometeizm", "type": "branch" },
+    { "from": "konrad-wallenrod", "to": "m-patriotyzm", "type": "branch" },
+    { "from": "pan-tadeusz", "to": "m-patriotyzm", "type": "branch" },
+    { "from": "kordian", "to": "m-bunt", "type": "branch" },
+    { "from": "m-mesjanizm", "to": "br-powstania", "type": "bridge" }
+  ]
+}
